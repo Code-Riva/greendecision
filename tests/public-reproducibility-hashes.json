@@ -1,0 +1,12 @@
+{
+  "Dataset_Simulasi_20_Laundry.csv": "eeb44bc6d5795ff306c2b74667a55738c91e57e4cd1e4e8c9023cfd7f319fa26",
+  "reference/Dataset_Simulasi_20_Laundry.csv": "eeb44bc6d5795ff306c2b74667a55738c91e57e4cd1e4e8c9023cfd7f319fa26",
+  "reference/expected_baseline.json": "a35276425badf2c97df6310c8ea37e24f9966ca1c7d4916ea820754271a1aca8",
+  "reference/laundry_inputs.csv": "4c03fb22b745434eca40c88a46428ede98ffe1e64f14f6a85856891d0c2208e4",
+  "reference/preset.json": "132bd4fb62f7f8f9666d68f954df033c52903f319e9cca9e9932b88876acec17",
+  "reference/requirements.txt": "99f43573522565d7c480efd1f954892948033915df6a4e685327e995d3396eb6",
+  "reference/Sensitivitas_AHP_SAW.csv": "43ca97a61a541258f5b8a4c323f5e08def2befb8adf6aa45c8818da760a98ecd",
+  "reference/Sensitivitas_Detail_AHP_SAW.csv": "cf161b3bd7d4fdb8c8108e44c31edc925f1e578a077dbfcd447bec5d41e2f6c1",
+  "reference/Simulasi_AHP_SAW.py": "85200b8a1274e980e60cb90f8af4f13db7c8d3cb1685463e975663486e10fb4c",
+  "reference/verify_reference.py": "42724e02f79a8731be2b2c9997202d322252e1ee5b88d64585eca6487981d366"
+}

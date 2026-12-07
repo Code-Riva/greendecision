@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "id": "e853a89b-1027-40d8-812f-fd0edb49b006",
+  "name": "Seleksi Pendanaan UMKM Laundry Bandung",
+  "kind": "laundry",
+  "synthetic": true,
+  "presetVersion": "research-v1",
+  "revision": 1,
+  "createdAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "assumptions": "DEMONSTRASI SINTETIS BARU: enam UMKM laundry fiktif di Bandung, bukan observasi lapangan dan bukan dataset baseline penelitian 20 laundry Jatinangor. Nama usaha, operasi, arus kas, kesiapan dan kelayakan teknis sepenuhnya rekaan. Menggunakan metode/parameter hipotetis research-v1 dengan dataset DIMODIFIKASI (revisi 1). Volume kg/bulan; energi kWh/kg; air liter/kg; investasi/dana sendiri IDR; biaya tambahan, CFADS awal dan cicilan eksisting IDR/bulan. Tarif listrik 1500 IDR/kWh, air 12 IDR/liter, bunga nominal tahunan 10%, tenor 36 bulan, kesiapan minimum 3. Investor: DSCR minimal 1,20; CSR: bantuan maksimal 20 juta IDR; keduanya menerapkan syarat teknis, penghematan dan manfaat positif. Matriks preferensi hipotetis, bukan penilaian pakar. Skor adalah indeks prioritas, bukan probabilitas atau persetujuan pendanaan. Ruang lingkup aplikasi studi utama tetap Jatinangor; Bandung hanya variasi contoh impor. Kajian literatur sementara.",
+  "criteria": [
+    {
+      "id": "C1",
+      "label": "Penghematan energi",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 50.0,
+      "description": "Batas tetap hipotetis mengikuti metode penelitian; input demo terpisah dari baseline."
+    },
+    {
+      "id": "C2",
+      "label": "Penghematan air",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 50.0,
+      "description": "Batas tetap hipotetis mengikuti metode penelitian; input demo terpisah dari baseline."
+    },
+    {
+      "id": "C3",
+      "label": "Kesiapan implementasi",
+      "unit": "score",
+      "direction": "benefit",
+      "lower": 1.0,
+      "upper": 5.0,
+      "description": "Batas tetap hipotetis mengikuti metode penelitian; input demo terpisah dari baseline."
+    },
+    {
+      "id": "C4",
+      "label": "ROI proyek",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 60.0,
+      "description": "Batas tetap hipotetis mengikuti metode penelitian; input demo terpisah dari baseline."
+    },
+    {
+      "id": "C5",
+      "label": "DSCR",
+      "unit": "ratio",
+      "direction": "benefit",
+      "lower": 1.0,
+      "upper": 3.0,
+      "description": "Batas tetap hipotetis mengikuti metode penelitian; input demo terpisah dari baseline."
+    },
+    {
+      "id": "C6",
+      "label": "Kesenjangan pendanaan",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 100.0,
+      "description": "Batas tetap hipotetis mengikuti metode penelitian; input demo terpisah dari baseline."
+    },
+    {
+      "id": "C7",
+      "label": "Kebutuhan dana bantuan",
+      "unit": "IDR",
+      "direction": "cost",
+      "lower": 0.0,
+      "upper": 20000000.0,
+      "description": "Batas tetap hipotetis mengikuti metode penelitian; input demo terpisah dari baseline."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "B01",
+      "label": "Aurora Laundry",
+      "values": {},
+      "raw": {
+        "kg": 2600,
+        "e0": 0.24,
+        "e1": 0.144,
+        "w0": 20,
+        "w1": 12,
+        "invest": 18000000,
+        "own": 6000000,
+        "om": 100000,
+        "cfads0": 2200000,
+        "existing": 400000,
+        "flags": "1111",
+        "tech": 1
+      }
+    },
+    {
+      "id": "B02",
+      "label": "Emerald Laundry",
+      "values": {},
+      "raw": {
+        "kg": 1800,
+        "e0": 0.25,
+        "e1": 0.13,
+        "w0": 22,
+        "w1": 11,
+        "invest": 16000000,
+        "own": 8000000,
+        "om": 90000,
+        "cfads0": 1600000,
+        "existing": 350000,
+        "flags": "1111",
+        "tech": 1
+      }
+    },
+    {
+      "id": "B03",
+      "label": "Sapphire Laundry",
+      "values": {},
+      "raw": {
+        "kg": 4500,
+        "e0": 0.26,
+        "e1": 0.13,
+        "w0": 22,
+        "w1": 11,
+        "invest": 30000000,
+        "own": 5000000,
+        "om": 120000,
+        "cfads0": 3200000,
+        "existing": 250000,
+        "flags": "1111",
+        "tech": 1
+      }
+    },
+    {
+      "id": "B04",
+      "label": "Natura Laundry",
+      "values": {},
+      "raw": {
+        "kg": 1000,
+        "e0": 0.24,
+        "e1": 0.156,
+        "w0": 20,
+        "w1": 13,
+        "invest": 12000000,
+        "own": 2000000,
+        "om": 80000,
+        "cfads0": 350000,
+        "existing": 600000,
+        "flags": "1110",
+        "tech": 1
+      }
+    },
+    {
+      "id": "B05",
+      "label": "Crystal Laundry",
+      "values": {},
+      "raw": {
+        "kg": 2200,
+        "e0": 0.24,
+        "e1": 0.144,
+        "w0": 20,
+        "w1": 12,
+        "invest": 18000000,
+        "own": 5000000,
+        "om": 95000,
+        "cfads0": 1800000,
+        "existing": 400000,
+        "flags": "1111",
+        "tech": 0
+      }
+    },
+    {
+      "id": "B06",
+      "label": "Lotus Laundry",
+      "values": {},
+      "raw": {
+        "kg": 1600,
+        "e0": 0.25,
+        "e1": 0.15,
+        "w0": 21,
+        "w1": 12.6,
+        "invest": 14000000,
+        "own": 4000000,
+        "om": 85000,
+        "cfads0": 1500000,
+        "existing": 300000,
+        "flags": "1000",
+        "tech": 1
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "id": "Investor",
+      "criterionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "matrix": [
+        [
+          1.0,
+          1.0,
+          2.0,
+          0.5,
+          0.5
+        ],
+        [
+          1.0,
+          1.0,
+          2.0,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          2.0,
+          2.0,
+          3.0,
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          2.0,
+          3.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "label": "Investor",
+      "kind": "investor",
+      "rules": []
+    },
+    {
+      "id": "CSR",
+      "criterionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C6",
+        "C7"
+      ],
+      "matrix": [
+        [
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          3.0
+        ],
+        [
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          3.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ],
+      "label": "CSR",
+      "kind": "csr",
+      "rules": []
+    }
+  ],
+  "parameters": {
+    "electricity_rp_kwh": 1500,
+    "water_rp_l": 12,
+    "loan_nominal_annual_rate": 0.1,
+    "loan_months": 36,
+    "min_readiness": 3,
+    "min_dscr": 1.2,
+    "max_grant_rp": 20000000
+  },
+  "sensitivityDelta": 0.2
+}

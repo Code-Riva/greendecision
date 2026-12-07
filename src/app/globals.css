@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dashboard"] {
+  color-scheme: light;
+  /* Shared Neutral Tokens */
+  --gd-bg: #F8FAFC;
+  --gd-surface: #FFFFFF;
+  --gd-surface-muted: #F1F5F9;
+  --gd-border: #E2E8F0;
+  --gd-border-strong: #CBD5E1;
+  --gd-ink: #0F172A;
+  --gd-ink-muted: #64748B;
+
+  /* Universal Semantic Tokens */
+  --gd-success: #334155;
+  --gd-failure: #B91C1C;
+  --gd-warning: #B45309;
+  --gd-inactive: #64748B;
+
+  /* Dashboard Brand — Deep Emerald */
+  --gd-accent: #047857;
+  --gd-accent-hover: #064E3B;
+  --gd-accent-deep: #064E3B;
+  --gd-accent-highlight: #D1FAE5;
+  --gd-accent-soft: #ECFDF5;
+  --gd-accent-border: #A7F3D0;
+}
+
+[data-theme="investor"] {
+  /* Investor — Executive Sapphire */
+  --gd-accent: #244B80;
+  --gd-accent-hover: #19365E;
+  --gd-accent-deep: #19365E;
+  --gd-accent-highlight: #DCE6F4;
+  --gd-accent-soft: #EDF2F9;
+  --gd-accent-border: #C2D2E8;
+}
+
+[data-theme="csr"] {
+  /* CSR — Royal Plum */
+  --gd-accent: #705080;
+  --gd-accent-hover: #50385D;
+  --gd-accent-deep: #50385D;
+  --gd-accent-highlight: #ECE0F2;
+  --gd-accent-soft: #F5EFF8;
+  --gd-accent-border: #D8C8E0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--gd-bg);
+  color: var(--gd-ink);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--gd-accent);
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea {
+  accent-color: var(--gd-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

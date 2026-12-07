@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "parameters": {
+    "electricity_rp_kwh": 1500,
+    "water_rp_l": 12,
+    "loan_nominal_annual_rate": 0.1,
+    "loan_months": 36,
+    "min_readiness": 3,
+    "min_dscr": 1.2,
+    "max_grant_rp": 20000000,
+    "sensitivity_delta": 0.2
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "label": "Penghematan energi",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 50.0
+    },
+    {
+      "id": "C2",
+      "label": "Penghematan air",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 50.0
+    },
+    {
+      "id": "C3",
+      "label": "Kesiapan implementasi",
+      "unit": "score",
+      "direction": "benefit",
+      "lower": 1.0,
+      "upper": 5.0
+    },
+    {
+      "id": "C4",
+      "label": "ROI proyek",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 60.0
+    },
+    {
+      "id": "C5",
+      "label": "DSCR",
+      "unit": "ratio",
+      "direction": "benefit",
+      "lower": 1.0,
+      "upper": 3.0
+    },
+    {
+      "id": "C6",
+      "label": "Kesenjangan pendanaan",
+      "unit": "%",
+      "direction": "benefit",
+      "lower": 0.0,
+      "upper": 100.0
+    },
+    {
+      "id": "C7",
+      "label": "Kebutuhan dana bantuan",
+      "unit": "IDR",
+      "direction": "cost",
+      "lower": 0.0,
+      "upper": 20000000.0
+    }
+  ],
+  "profiles": [
+    {
+      "id": "Investor",
+      "criterionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "matrix": [
+        [
+          1.0,
+          1.0,
+          2.0,
+          0.5,
+          0.5
+        ],
+        [
+          1.0,
+          1.0,
+          2.0,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          2.0,
+          2.0,
+          3.0,
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          2.0,
+          3.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "CSR",
+      "criterionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C6",
+        "C7"
+      ],
+      "matrix": [
+        [
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          3.0
+        ],
+        [
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          3.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    }
+  ]
+}
